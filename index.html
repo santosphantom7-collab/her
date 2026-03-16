@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Shay ❤️</title>
+<style>
+body {
+  margin:0;
+  padding:0;
+  font-family:'Segoe UI',sans-serif;
+  background: linear-gradient(135deg,#ff758c,#ff7eb3);
+  color:white;
+  text-align:center;
+  overflow-x:hidden;
+}
+
+.container{
+  max-width:700px;
+  margin:auto;
+  padding:50px 25px;
+}
+
+h1{
+  font-size:42px;
+  margin-bottom:20px;
+}
+
+p{
+  font-size:20px;
+  line-height:1.8;
+  margin:20px 0;
+}
+
+button{
+  padding:15px 28px;
+  font-size:18px;
+  border:none;
+  border-radius:30px;
+  background:white;
+  color:#ff4d79;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  transform:scale(1.08);
+}
+
+.hidden{
+  display:none;
+  margin-top:30px;
+}
+
+.footer{
+  margin-top:60px;
+  font-size:18px;
+  opacity:0.9;
+}
+
+/* Floating hearts */
+.heart{
+  position:fixed;
+  font-size:20px;
+  animation:float 6s linear infinite;
+  opacity:0.7;
+}
+
+@keyframes float{
+  0%{transform:translateY(100vh); opacity:0;}
+  50%{opacity:1;}
+  100%{transform:translateY(-10vh); opacity:0;}
+}
+
+/* Music section */
+.music-section{
+  margin-top:50px;
+  padding:25px;
+  background:rgba(255,255,255,0.15);
+  border-radius:15px;
+}
+
+.song{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin:15px 0;
+  font-size:18px;
+}
+
+.song button{
+  background:white;
+  color:#ff4d79;
+  border:none;
+  padding:8px 16px;
+  border-radius:20px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+.song button:hover{
+  transform:scale(1.1);
+}
+
+/* Mini love notes */
+.love-note{
+  margin:30px 0;
+  padding:20px;
+  background:rgba(255,255,255,0.1);
+  border-radius:15px;
+  font-size:18px;
+  line-height:1.6;
+  text-align:left;
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>Hey Shay ❤️</h1>
+
+<p>Sometimes I notice you hold your heart back a little, like you're scared of getting attached.</p>
+<p>And I get it. Love can feel overwhelming, especially when it’s real and deep.</p>
+<p>But you don’t have to worry with me. I’m not going anywhere. Not for a day, not for a week, not ever.</p>
+
+<div class="love-note">
+You mean the world to me, Shay. Every smile, every laugh, every quiet moment you share with me is something I cherish deeply.
+</div>
+
+<p>Being your boyfriend isn’t just a role — it’s a choice I make every day. Choosing you. Choosing us.</p>
+<p>Even when life feels chaotic or uncertain, I want you to know you’re safe with me. You don’t need to protect your heart here — I’ll take care of it with you.</p>
+
+<div class="love-note">
+I love the little things about you: the way your eyes light up when you’re excited, the way you laugh at silly jokes, and even the quiet moments when words aren’t needed.
+</div>
+
+<p>Sometimes we move fast. Sometimes we feel a little unsure. But I’ll never rush you. I’ll never make you feel pressured. I want this to feel natural — just us, in our own rhythm.</p>
+
+<button onclick="showMessage()">Click this ❤️</button>
+
+<p id="extra" class="hidden">
+If your heart needs time, that's okay.<br>
+Take it slow if you need to.<br><br>
+Just know that I'm still going to be right here —<br>
+loving you, choosing you, and staying exactly where I want to be.<br><br>
+With you.<br><br>
+Every time you doubt, I’ll be your reassurance.<br>
+Every time you fear, I’ll be your comfort.<br>
+Every time you smile, I’ll celebrate with you.<br><br>
+Forever yours.<br>❤️
+</p>
+
+<div class="music-section">
+<h2>🎧 Soundtrack for this page</h2>
+<p>Press play and read this while the music plays.</p>
+
+<div class="song">
+  <span>Paradise — Chase Atlantic</span>
+  <a href="https://www.youtube.com/results?search_query=Paradise+Chase+Atlantic" target="_blank">
+    <button>▶ Play</button>
+  </a>
+</div>
+
+<div class="song">
+  <span>Some Of Your Love — PARTYNEXTDOOR</span>
+  <a href="https://www.youtube.com/results?search_query=Some+Of+Your+Love+Partynextdoor" target="_blank">
+    <button>▶ Play</button>
+  </a>
+</div>
+</div>
+
+<div class="love-note">
+Every day with you feels like a little adventure. A little paradise. Even when life is messy, chaotic, or uncertain, having you by my side makes everything better.
+</div>
+
+<div class="footer">
+From your boyfriend
+</div>
+
+</div>
+
+<script>
+function showMessage(){
+  document.getElementById("extra").style.display="block";
+}
+
+// Floating hearts
+function createHeart(){
+  const heart=document.createElement("div");
+  heart.classList.add("heart");
+  heart.innerHTML="❤️";
+  heart.style.left=Math.random()*100+"vw";
+  heart.style.fontSize=(Math.random()*20+10)+"px";
+  document.body.appendChild(heart);
+  setTimeout(()=>{heart.remove();},6000);
+}
+setInterval(createHeart,500);
+</script>
+
+</body>
+</html>
